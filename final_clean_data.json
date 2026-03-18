@@ -1,0 +1,342 @@
+[
+    {
+        "part_name": "X - Saddle Plate",
+        "drawing_number": "609001016252",
+        "mass": "1.781 kg",
+        "scale": "1:2.5",
+        "material": "MS",
+        "finish": "Zinc",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609001016252.pdf"
+    },
+    {
+        "part_name": "Motor Tensioner",
+        "drawing_number": "609001016263",
+        "mass": "0.091 kg",
+        "scale": "1:1",
+        "material": "MS",
+        "finish": "BOC",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609001016263.pdf"
+    },
+    {
+        "part_name": "Stopper Pad",
+        "drawing_number": "609001016274",
+        "mass": "0.814 kg",
+        "scale": "1:1.43",
+        "material": "MS",
+        "finish": "Zinc",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609001016274.pdf"
+    },
+    {
+        "part_name": "ection holes and should be as per drawing",
+        "drawing_number": "609001016296",
+        "mass": "0.065 kg",
+        "scale": "2:1",
+        "material": "MS",
+        "finish": "Zinc Plating",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609001016296.pdf"
+    },
+    {
+        "part_name": "Lifting Block - Main Base",
+        "drawing_number": "609001016445",
+        "mass": "4.492 kg",
+        "scale": "1:2",
+        "material": "MildSteel",
+        "finish": "Paint Yellow",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609001016445.pdf"
+    },
+    {
+        "part_name": "StopperPad",
+        "drawing_number": "609001034436",
+        "mass": "0.240 kg",
+        "scale": "1:1",
+        "material": "MS",
+        "finish": "Zinc",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609001034436.pdf"
+    },
+    {
+        "part_name": "Vertical Support Bar",
+        "drawing_number": "Unknown",
+        "mass": "Unknown",
+        "scale": "Unknown",
+        "material": "MS",
+        "finish": "Painted A 6090011A0264-1 1:2 File:",
+        "company": "SYSTEMS (P) LTD.",
+        "filename": "6090011A0264-1.pdf"
+    },
+    {
+        "part_name": "Calibaration Pad",
+        "drawing_number": "Unknown",
+        "mass": "0.427 kg",
+        "scale": "1:1",
+        "material": "MildSteel",
+        "finish": "Zinc Plating",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "6090011A0957.pdf"
+    },
+    {
+        "part_name": "Deburr all sharp edges",
+        "drawing_number": "609002015368",
+        "mass": "Unknown",
+        "scale": "Unknown",
+        "material": "En8",
+        "finish": "BOC - A 609002015368 File:",
+        "company": "LTD.",
+        "filename": "609002015368.pdf"
+    },
+    {
+        "part_name": "A SECTION A-A",
+        "drawing_number": "609002044516",
+        "mass": "0.219 kg",
+        "scale": "1:1",
+        "material": "MS",
+        "finish": "Zinc",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609002044516.pdf"
+    },
+    {
+        "part_name": "Mtg. Block",
+        "drawing_number": "609002100693",
+        "mass": "0.715 kg",
+        "scale": "1:1.25",
+        "material": "MildSteel",
+        "finish": "BOC",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609002100693.pdf"
+    },
+    {
+        "part_name": "Bottom Hing",
+        "drawing_number": "Unknown",
+        "mass": "0.016 kg",
+        "scale": "Unknown",
+        "material": "delrin",
+        "finish": "Unknown",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "6090021B0582.pdf"
+    },
+    {
+        "part_name": "Stopper Block",
+        "drawing_number": "609003011135",
+        "mass": "0.091 kg",
+        "scale": "1:1",
+        "material": "MS",
+        "finish": "BOC",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609003011135.pdf"
+    },
+    {
+        "part_name": "Lifting Block - Main Base",
+        "drawing_number": "609003016447",
+        "mass": "2.491 kg",
+        "scale": "1:2",
+        "material": "MildSteel",
+        "finish": "Paint Yellow",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609003016447.pdf"
+    },
+    {
+        "part_name": "Z Bearing Block - ML2X6.7",
+        "drawing_number": "609003045184",
+        "mass": "0.125 kg",
+        "scale": "1:1",
+        "material": "MS",
+        "finish": "Zinc",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609003045184.pdf"
+    },
+    {
+        "part_name": "Side Plate",
+        "drawing_number": "609003100951",
+        "mass": "3.460 kg",
+        "scale": "1:2",
+        "material": "MS",
+        "finish": "Zinc Plating",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609003100951.pdf"
+    },
+    {
+        "part_name": "Hyd Manifold",
+        "drawing_number": "Unknown",
+        "mass": "Unknown",
+        "scale": "Unknown",
+        "material": "MS",
+        "finish": "BOC - A 6090031A0506 File:",
+        "company": "LTD.",
+        "filename": "6090031A0506.pdf"
+    },
+    {
+        "part_name": "Break Sharp Edges.",
+        "drawing_number": "Unknown",
+        "mass": "Unknown",
+        "scale": "Unknown",
+        "material": "Nylocast",
+        "finish": "A 6090031A0733 File:",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "6090031A0733.pdf"
+    },
+    {
+        "part_name": "Break Sharp Edges.",
+        "drawing_number": "Unknown",
+        "mass": "Unknown",
+        "scale": "Unknown",
+        "material": "Nylocast",
+        "finish": "A 6090031A0744 File:",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "6090031A0744.pdf"
+    },
+    {
+        "part_name": "Bearing Housing - BS Axis",
+        "drawing_number": "609004040550",
+        "mass": "0.402 kg",
+        "scale": "1:1",
+        "material": "Aluminum, 7075-T6",
+        "finish": "Hard Anodize",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609004040550.pdf"
+    },
+    {
+        "part_name": "Stopper Block",
+        "drawing_number": "609004100173",
+        "mass": "Unknown",
+        "scale": "Unknown",
+        "material": "MS",
+        "finish": "BOC - A 609004100173 File:",
+        "company": "SYSTEMS (P) LTD.",
+        "filename": "609004100173.pdf"
+    },
+    {
+        "part_name": "Pin Locating Bracket",
+        "drawing_number": "609004103070",
+        "mass": "2.959 kg",
+        "scale": "1:2",
+        "material": "MS",
+        "finish": "BOC",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609004103070.pdf"
+    },
+    {
+        "part_name": "Hinge block",
+        "drawing_number": "Unknown",
+        "mass": "0.070 kg",
+        "scale": "Unknown",
+        "material": "MS",
+        "finish": "BOC",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "6090041B0357.pdf"
+    },
+    {
+        "part_name": "Deburr all sharp edges",
+        "drawing_number": "609006015839",
+        "mass": "0.340 kg",
+        "scale": "1:1",
+        "material": "MS",
+        "finish": "Zinc",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609006015839.pdf"
+    },
+    {
+        "part_name": "Pivot Block",
+        "drawing_number": "609006100664",
+        "mass": "0.111 kg",
+        "scale": "1:1",
+        "material": "MildSteel",
+        "finish": "BOC",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609006100664.pdf"
+    },
+    {
+        "part_name": "5 chamfer.",
+        "drawing_number": "Unknown",
+        "mass": "4.181 kg",
+        "scale": "1:2.5",
+        "material": "OHNS",
+        "finish": "BOC",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "6090061A0106-1.pdf"
+    },
+    {
+        "part_name": "5 chamfer.",
+        "drawing_number": "Unknown",
+        "mass": "7.586 kg",
+        "scale": "1:2.5",
+        "material": "OHNS",
+        "finish": "BOC",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "6090061A0173-1.pdf"
+    },
+    {
+        "part_name": "Jacking Block",
+        "drawing_number": "609007060169",
+        "mass": "0.038 kg",
+        "scale": "Unknown",
+        "material": "MS",
+        "finish": "Zing",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609007060169.pdf"
+    },
+    {
+        "part_name": "Felt gear holder",
+        "drawing_number": "609008010416",
+        "mass": "Unknown",
+        "scale": "Unknown",
+        "material": "MS",
+        "finish": "BOC - A 609008010416 File:",
+        "company": "SYSTEMS (P) LTD.",
+        "filename": "609008010416.pdf"
+    },
+    {
+        "part_name": "Motor Mtg. Plate - Z Axis",
+        "drawing_number": "609010035929",
+        "mass": "0.382 kg",
+        "scale": "1:2",
+        "material": "MildSteel",
+        "finish": "Zinc Plating",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609010035929.pdf"
+    },
+    {
+        "part_name": "Jacking block - Z",
+        "drawing_number": "609019060168",
+        "mass": "0.013 kg",
+        "scale": "2:1",
+        "material": "MS",
+        "finish": "Zinc plating",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609019060168.pdf"
+    },
+    {
+        "part_name": "Felt Bracket",
+        "drawing_number": "609027010710",
+        "mass": "0.049 kg",
+        "scale": "Unknown",
+        "material": "MildSteel",
+        "finish": "Zinc Plating",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609027010710.pdf"
+    },
+    {
+        "part_name": "otes:",
+        "drawing_number": "609032065529",
+        "mass": "Unknown",
+        "scale": "Unknown",
+        "material": "Aluminuim",
+        "finish": "Hard anodize A 609032065529 File:",
+        "company": "LTD.",
+        "filename": "609032065529.pdf"
+    },
+    {
+        "part_name": "Remove all sharp edges",
+        "drawing_number": "609045040010",
+        "mass": "11.511 kg",
+        "scale": "1:2",
+        "material": "Unknown",
+        "finish": "Paint(Black)",
+        "company": "PROTECK MACHINERY (P) LTD.",
+        "filename": "609045040010.pdf"
+    }
+]
